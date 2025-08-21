@@ -1,0 +1,24 @@
+[
+  {
+    "name": "Amoxicillin",
+    "strength": "500 mg",
+    "form": "capsule",
+    "pack": 20,
+    "qty": 120,
+    "threshold": 40,
+    "expiry": "2026-05-01",
+    "location": "Shelf A",
+    "created_at": "2025-08-21 22:38:15"
+  },
+  {
+    "name": "Paracetamol",
+    "strength": "500 mg",
+    "form": "tablet",
+    "pack": 20,
+    "qty": 16,
+    "threshold": 20,
+    "expiry": "2027-01-01",
+    "location": "Drawer 1",
+    "created_at": "2025-08-22 00:40:38"
+  }
+]
